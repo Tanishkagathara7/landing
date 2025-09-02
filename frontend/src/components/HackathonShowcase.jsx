@@ -37,7 +37,7 @@ const HackathonShowcase = () => {
     { name: 'React + Vite', icon: <Code className="w-6 h-6" />, color: 'bg-blue-500' },
     { name: 'FastAPI', icon: <Zap className="w-6 h-6" />, color: 'bg-green-500' },
     { name: 'MongoDB', icon: <Database className="w-6 h-6" />, color: 'bg-emerald-500' },
-    { name: 'AI/ML Integration', icon: <Cpu className="w-6 h-6" />, color: 'bg-purple-500' }
+    { name: 'Modern UI/UX', icon: <Sparkles className="w-6 h-6" />, color: 'bg-purple-500' }
   ];
 
   const features = [

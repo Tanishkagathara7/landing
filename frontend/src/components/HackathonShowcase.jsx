@@ -451,7 +451,7 @@ const HackathonShowcase = () => {
             </div>
           </div>
           <div className="mt-8 pt-8 border-t border-white/10 text-center text-white/60">
-            <p>&copy; 2024 Code-A-Thon Project. Built with passion and innovation in 7 hours.</p>
+            <p>&copy; 2025 Code-A-Thon Project. Built with passion and innovation in 7 hours.</p>
           </div>
         </div>
       </footer>

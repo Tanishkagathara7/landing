@@ -150,7 +150,7 @@ const HackathonShowcase = () => {
                   </span>
                 </h1>
                 <p className="text-xl text-white/80 leading-relaxed">
-                  Built in 7 hours for Code-A-Thon 2024. A comprehensive solution addressing modern challenges 
+                  Built in 7 hours for Code-A-Thon 2025. A comprehensive solution addressing modern challenges 
                   with innovative technology, seamless user experience, and scalable architecture.
                 </p>
               </div>

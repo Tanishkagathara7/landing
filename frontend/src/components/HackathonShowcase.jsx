@@ -392,7 +392,7 @@ const HackathonShowcase = () => {
               <div className="flex items-center justify-center mb-8">
                 <Target className="w-12 h-12 text-purple-400 mr-4" />
                 <div>
-                  <h2 className="text-3xl font-bold text-white">Code-A-Thon 2024</h2>
+                  <h2 className="text-3xl font-bold text-white">Code-A-Thon 2025</h2>
                   <p className="text-white/60">Best Website Category - Solo Developer</p>
                 </div>
               </div>

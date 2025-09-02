@@ -117,7 +117,7 @@ const HackathonShowcase = () => {
               <Rocket className="w-8 h-8 text-purple-400" />
               <span className="text-xl font-bold">InnovateSolve</span>
               <Badge className="bg-purple-500/20 text-purple-300 border-purple-500/30">
-                Code-A-Thon 2024
+                Code-A-Thon 2025
               </Badge>
             </div>
             <div className="flex items-center space-x-6">
